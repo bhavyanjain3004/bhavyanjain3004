@@ -1,39 +1,17 @@
 <p align="center">
-  <a href="https://github.com/bhavyanjain3004">
-    <img src="./assets/hero-banner.svg" alt="Bhavya Jain" width="100%" />
-  </a>
+  <a href="https://github.com/bhavyanjain3004"><img src="./assets/hero-banner.svg" alt="Bhavya Jain" width="100%" /></a>
 </p>
 
 <p align="center">
-  <a href="#portfolio-link">
-    <img src="./assets/btn-portfolio.svg" alt="Portfolio" height="36" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/bhavya-jain-2424b0250/">
-    <img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36" />
-  </a>
-  &nbsp;
-  <a href="mailto:bhavyajain3004@gmail.com">
-    <img src="./assets/btn-gmail.svg" alt="Say Hi — bhavyajain3004@gmail.com" height="36" />
-  </a>
-  &nbsp;
-  <a href="https://leetcode.com/u/bhavyajain3004/">
-    <img src="./assets/btn-leetcode.svg" alt="LeetCode" height="36" />
-  </a>
+  <a href="#portfolio-link"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="36" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/bhavya-jain-2424b0250/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36" /></a>&nbsp;&nbsp;<a href="mailto:bhavyajain3004@gmail.com"><img src="./assets/btn-gmail.svg" alt="Say Hi — bhavyajain3004@gmail.com" height="36" /></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/bhavyajain3004/"><img src="./assets/btn-leetcode.svg" alt="LeetCode" height="36" /></a>
 </p>
 
 ## Projects
 
 <p align="center">
-  <a href="https://checkout-eight-gamma.vercel.app/">
-    <img src="./assets/card-checkout.svg" alt="CheckOut — An AI-assisted research tool for unfamiliar online shops and social sellers, with cited evidence rather than a fraud probability." width="32%" />
-  </a>
-  <a href="https://databench.onrender.com/">
-    <img src="./assets/card-dataworkbench.svg" alt="DataWorkbench — A no-code data engineering workbench for preparing, exploring and modeling messy datasets." width="32%" />
-  </a>
-  <a href="https://lightlink-sooty.vercel.app/">
-    <img src="./assets/card-lightlink.svg" alt="LightLink — Browser-based optical file transfer between screens and cameras, without requiring Wi-Fi, Bluetooth or pairing for transmission." width="32%" />
-  </a>
+  <a href="https://checkout-eight-gamma.vercel.app/"><img src="./assets/card-checkout.svg" alt="CheckOut — An AI-assisted research tool for unfamiliar online shops and social sellers, with cited evidence rather than a fraud probability." width="32%" /></a>
+  <a href="https://databench.onrender.com/"><img src="./assets/card-dataworkbench.svg" alt="DataWorkbench — A no-code data engineering workbench for preparing, exploring and modeling messy datasets." width="32%" /></a>
+  <a href="https://lightlink-sooty.vercel.app/"><img src="./assets/card-lightlink.svg" alt="LightLink — Browser-based optical file transfer between screens and cameras, without requiring Wi-Fi, Bluetooth or pairing for transmission." width="32%" /></a>
 </p>
 
 <p align="center">
