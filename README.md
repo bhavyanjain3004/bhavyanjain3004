@@ -24,31 +24,27 @@
 
 ## Projects
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" valign="top" width="33.33%">
-      <a href="https://checkout-eight-gamma.vercel.app/">
-        <img src="./assets/card-checkout.svg" alt="CheckOut — An AI-assisted research tool for unfamiliar online shops and social sellers, with cited evidence rather than a fraud probability." width="100%" />
-      </a>
-      <br />
-      <sub><a href="https://checkout-eight-gamma.vercel.app/">try it</a> · <a href="https://github.com/bhavyanjain3004/checkout">code</a></sub>
-    </td>
-    <td align="center" valign="top" width="33.33%">
-      <a href="https://databench.onrender.com/">
-        <img src="./assets/card-dataworkbench.svg" alt="DataWorkbench — A no-code data engineering workbench for preparing, exploring and modeling messy datasets." width="100%" />
-      </a>
-      <br />
-      <sub><a href="https://databench.onrender.com/">try it</a> · <a href="https://github.com/bhavyanjain3004/databench">code</a></sub>
-    </td>
-    <td align="center" valign="top" width="33.33%">
-      <a href="https://lightlink-sooty.vercel.app/">
-        <img src="./assets/card-lightlink.svg" alt="LightLink — Browser-based optical file transfer between screens and cameras, without requiring Wi-Fi, Bluetooth or pairing for transmission." width="100%" />
-      </a>
-      <br />
-      <sub><a href="https://lightlink-sooty.vercel.app/">try it</a> · <a href="https://github.com/bhavyanjain3004/lightlink">code</a></sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://checkout-eight-gamma.vercel.app/">
+    <img src="./assets/card-checkout.svg" alt="CheckOut — An AI-assisted research tool for unfamiliar online shops and social sellers, with cited evidence rather than a fraud probability." width="32%" />
+  </a>
+  <a href="https://databench.onrender.com/">
+    <img src="./assets/card-dataworkbench.svg" alt="DataWorkbench — A no-code data engineering workbench for preparing, exploring and modeling messy datasets." width="32%" />
+  </a>
+  <a href="https://lightlink-sooty.vercel.app/">
+    <img src="./assets/card-lightlink.svg" alt="LightLink — Browser-based optical file transfer between screens and cameras, without requiring Wi-Fi, Bluetooth or pairing for transmission." width="32%" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>
+    <b>CheckOut</b>: <a href="https://checkout-eight-gamma.vercel.app/">try it</a> · <a href="https://github.com/bhavyanjain3004/checkout">code</a>
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <b>DataWorkbench</b>: <a href="https://databench.onrender.com/">try it</a> · <a href="https://github.com/bhavyanjain3004/databench">code</a>
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <b>LightLink</b>: <a href="https://lightlink-sooty.vercel.app/">try it</a> · <a href="https://github.com/bhavyanjain3004/lightlink">code</a>
+  </sub>
+</p>
 
 ## Tech Stack
 
