@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="178" viewBox="0 0 1040 178" fill="none">
+  <rect x="0.5" y="0.5" width="1039" height="177" rx="12" fill="#0B0D12" stroke="#232936" stroke-width="1"/>
+
+  <!-- Header row -->
+  <text x="38" y="34" fill="#9AA4B6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.6">GITHUB ANALYTICS · SINCE 2023-03</text>
+  <text x="1002" y="34" text-anchor="end" fill="#6F7A8E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.8">updated 2027-01-01 UTC</text>
+
+  <!-- 4 Stat Columns -->
+  <g>
+    <text x="38" y="84" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700">1,979</text>
+    <text x="38" y="106" fill="#7AA8FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">TOTAL CONTRIBUTIONS</text>
+    <text x="38" y="122" fill="#7B8496" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">all-time since 2023-03</text>
+  </g>
+
+  <line x1="278" y1="54" x2="278" y2="126" stroke="#1E2430" stroke-width="1"/>
+
+  <g>
+    <text x="302" y="84" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700">1,050</text>
+    <text x="302" y="106" fill="#E0C878" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">CONTRIBUTIONS IN 2026</text>
+    <text x="302" y="122" fill="#7B8496" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">2023: 493 · 2024: 32 · 2025: 399</text>
+  </g>
+
+  <line x1="542" y1="54" x2="542" y2="126" stroke="#1E2430" stroke-width="1"/>
+
+  <g>
+    <text x="566" y="84" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700">66</text>
+    <text x="566" y="106" fill="#FF8B6B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">PUBLIC REPOSITORIES</text>
+    <text x="566" y="122" fill="#7B8496" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">open-source & portfolio</text>
+  </g>
+
+  <line x1="788" y1="54" x2="788" y2="126" stroke="#1E2430" stroke-width="1"/>
+
+  <g>
+    <text x="812" y="84" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700">Private</text>
+    <text x="812" y="106" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">PRIVATE ANALYTICS</text>
+    <text x="812" y="122" fill="#7B8496" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">enable GH_STATS_TOKEN secret</text>
+  </g>
+
+  <!-- Ratio Bar -->
+  <rect x="38" y="146" width="723.0" height="6" rx="3" fill="#7AA8FF"/>
+  <rect x="765.0" y="146" width="237.0" height="6" rx="3" fill="#FF8B6B"/>
+</svg>

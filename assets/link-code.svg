@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="28" viewBox="0 0 170 28" fill="none">
+  <style>.dot{fill:#8B949E}@media(prefers-color-scheme:light){.dot{fill:#57606A}}</style>
+  <text class="dot" x="2" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">·</text>
+  <text x="13" y="19" fill="#6EA3FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" text-decoration="underline">code</text>
+</svg>
