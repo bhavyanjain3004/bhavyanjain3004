@@ -55,5 +55,5 @@
 ## GitHub Analytics
 
 <p align="center">
-  <img src="./assets/github-analytics.svg" alt="GitHub Analytics — Total &amp; Private Contributions" width="100%" />
+  <img src="./assets/github-analytics.svg?v=2" alt="GitHub Analytics — Total &amp; Private Contributions" width="100%" />
 </p>
