@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#portfolio-link"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="36" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/bhavya-jain-2424b0250/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36" /></a>&nbsp;&nbsp;<a href="mailto:bhavyajain3004@gmail.com"><img src="./assets/btn-gmail.svg" alt="Say Hi — bhavyajain3004@gmail.com" height="36" /></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/bhavyajain3004/"><img src="./assets/btn-leetcode.svg" alt="LeetCode" height="36" /></a>
+  <a href="https://portfolio-github-io-lm5e.vercel.app/"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="36" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/bhavya-jain-2424b0250/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36" /></a>&nbsp;&nbsp;<a href="mailto:bhavyajain3004@gmail.com"><img src="./assets/btn-gmail.svg" alt="Say Hi — bhavyajain3004@gmail.com" height="36" /></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/bhavyajain3004/"><img src="./assets/btn-leetcode.svg" alt="LeetCode" height="36" /></a>
 </p>
 
 ## About Me
