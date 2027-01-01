@@ -163,7 +163,7 @@ def render_svg(stats: dict) -> str:
 
         col3_val = f"{stats['public_repos']:,}"
         col3_lbl = "PUBLIC REPOSITORIES"
-        col3_sub = "open-source & portfolio"
+        col3_sub = "open-source &amp; portfolio"
 
         col4_val = "Private"
         col4_lbl = "PRIVATE ANALYTICS"
